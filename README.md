@@ -51,15 +51,6 @@ If you move the file later, run `--install` again.
 
 Bluetooth timing can change after reconnecting, so you may need to adjust it again.
 
-### Close or quit
-
-| Action | Result |
-| --- | --- |
-| **✕** while playing | Window hides, sound continues |
-| Open dualsound again | Window comes back |
-| **✕** while stopped | App exits |
-| **Stop** | Sound returns to your previous output, app stays open |
-| **Quit** or `python3 dualsound.py --quit` | Stops the sound and exits |
 
 ### Keyboard
 
