@@ -56,14 +56,6 @@ Bluetooth timing can change after reconnecting, so you may need to adjust it aga
 
 Click the graph, then use **←** and **→** to choose a band and **↑** and **↓** to change it by 1 dB.
 
-## How it works
-
-```
-apps → equalizer → combined output ─┬→ delay 1 → earphone 1
-                                    └→ delay 2 → earphone 2
-```
-
-dualsound uses PipeWire's filter chain for the equalizer and delays, and a combine sink to split the sound.
 
 ## Troubleshooting
 
